@@ -1,0 +1,634 @@
+
+/* Navigation bar */
+.cicod-navbar {
+    background-color: #245B45;
+    padding: 0;
+    min-height: 80px;
+}
+
+/* Navigation links */
+.cicod-navbar .nav-link {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Hover effect */
+.cicod-navbar .nav-link:hover {
+    background-color: #6E9B62;
+    color: #FFFFFF;
+}
+
+/* Active navigation link */
+.cicod-navbar .navbar-nav .nav-link.active {
+    background-color: #F7F6F0;
+    color: #245B45;
+    font-weight: 600;
+}
+
+/* Navigation social icons */
+
+.cicod-social-links {
+    padding-left: 20px;
+}
+
+.cicod-social-links a {
+    color: #FFFFFF;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.cicod-social-links a:hover {
+    color: #E1A642;
+}
+
+
+/*programmes dropdown */
+
+.cicod-navbar .dropdown-menu {
+    background-color: #26332D;
+}
+
+.cicod-navbar .dropdown-item {
+    color: #F7F6F0;
+}
+
+.cicod-navbar .dropdown-item:hover {
+    background-color: #6E9B62;
+    color: #FFFFFF;
+}
+
+
+/*Main hero carousel*/
+
+.carousel-img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/*Programmes section */
+
+.featured-programmes {
+    background-color: #F7F6F0;
+}
+
+.featured-programmes h2 {
+    color: #245B45;
+    font-weight: 700;
+}
+
+.featured-programmes p {
+    color: #26332D;
+}
+
+
+/*cards*/
+
+.programme-card {
+    height: 100%;
+    border: 1px solid #E1E7DF;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.programme-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Programme card images */
+
+.programme-card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Programme card content */
+
+.programme-card .card-title {
+    color: #245B45;
+    font-weight: 600;
+}
+
+.programme-card .card-text {
+    color: #26332D;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.programme-card .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.programme-card .btn {
+    margin-top: auto;
+}
+
+
+/* programm carousel*/
+
+.programme-carousel {
+    position: relative;
+    padding: 0 55px;
+}
+
+/* Visible carousel area */
+
+.programme-viewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Moving track */
+
+.programme-track {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.6s ease;
+    will-change: transform;
+}
+
+/* Individual programme cards */
+
+.programme-card-item {
+    flex: 0 0 calc((100% - 40px) / 3);
+    min-width: 0;
+}
+
+
+/*programmes carousel controls*/
+
+.programme-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #245B45;
+    color: #FFFFFF;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.programme-prev {
+    left: 0;
+}
+
+.programme-next {
+    right: 0;
+}
+
+.programme-control:hover {
+    background-color: #6E9B62;
+}
+
+
+/* footer*/
+
+.site-footer {
+
+    background-color: #245B45;
+    color: #FFFFFF;
+    padding: 45px 0 20px;
+}
+
+/* Organisation logo */
+
+.footer-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.footer-brand h4 {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+/* Footer paragraphs */
+
+.site-footer p {
+    color: #E8EFEA;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-tagline {
+    font-style: italic;
+    color: #E1A642 !important;
+}
+
+/* Footer headings */
+
+.footer-heading {
+    color: #E1A642;
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Quick links and programmes */
+
+.footer-links,
+.footer-contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: #E1A642;
+}
+
+/* Contact information */
+
+.footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #FFFFFF;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.footer-contact i {
+    color: #E1A642;
+    font-size: 17px;
+}
+
+/* Social media icons */
+
+.footer-social-links {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.footer-social-links a {
+    color: #FFFFFF;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-social-links a:hover {
+    color: #E1A642;
+    transform: translateY(-3px);
+}
+
+/* Copyright section */
+.footer-bottom {
+    border-top: 1px solid #6E9B62;
+    margin-top: 35px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/*styling all pages hero section*/
+.hero{
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(36, 91, 69, 0.97),
+        rgba(36, 91, 69, 0.75),
+        rgba(36, 91, 69, 0.05)
+    );
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #FFFFFF;
+    width: 100%;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.hero-content h3 {
+    font-size: 23px;
+    max-width: 550px;
+    font-style: italic;
+}
+
+.hero-content p {
+    max-width: 480px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* second section */
+
+.intro {
+    background-color: #F7F6F0;
+    color: #26332D;
+}
+
+.section-heading {
+    color: #245B45;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.section-image {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+
+/* mission section */
+
+.mission-vision-section {
+    background-color: #F7F6F0;
+}
+
+.mission-card,
+.vision-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.mission-card {
+    background-color: #245B45;
+    color: #FFFFFF;
+}
+
+.vision-card {
+    background-color: #EAF1E9;
+    color: #26332D;
+}
+
+.mission-card h3 {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.vision-card h3 {
+    color: #245B45;
+    font-weight: 700;
+}
+
+.mission-card p,
+.vision-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+.mission-icon,
+.vision-icon {
+    font-size: 42px;
+    flex-shrink: 0;
+}
+
+.mission-icon {
+    color: #E1A642;
+}
+
+.vision-icon {
+    color: #245B45;
+}
+
+
+/* OBJECTIVES */
+
+.our-objectives {
+    background-color: #F7F6F0;
+}
+
+.objective-card {
+    text-align: center;
+    padding: 22px 15px;
+    height: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.objective-card:hover {
+    background-color: #EAF1E9;
+    transform: translateY(-4px);
+}
+
+.objective-card i {
+    display: block;
+    font-size: 38px;
+    color: #245B45;
+    margin-bottom: 15px;
+}
+
+.objective-card h5 {
+    color: #245B45;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.objective-card p {
+    color: #26332D;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/*OUR APPROACH */
+
+.our-approach-section {
+    background-color: #F7F6F0;
+}
+
+.approach-card {
+    text-align: center;
+    border: 1px solid #D8E2D8;
+    border-radius: 9px;
+    padding: 22px 14px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.approach-card:hover {
+    background-color: #EAF1E9;
+    transform: translateY(-4px);
+}
+
+.approach-card i {
+    font-size: 38px;
+    color: #245B45;
+    margin-bottom: 12px;
+}
+
+.approach-card h5 {
+    color: #245B45;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.approach-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+
+/*AREAS OF FOCUS */
+
+.about-programmes-section {
+    background-color: #F7F6F0;
+}
+
+.focus-card {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 9px;
+}
+
+.focus-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.focus-card:hover img {
+    transform: scale(1.07);
+}
+
+.focus-card h5 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 12px 8px;
+    background-color: #245B45;
+    color: #FFFFFF;
+    font-size: 14px;
+    text-align: center;
+}
+
+/*about section*/
+.about-cta-section {
+    background-color: #F7F6F0;
+    padding: 5px 0 25px;
+}
+
+.about-cta-content {
+    background-color: #245B45;
+    color: #FFFFFF;
+    border-radius: 9px;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.about-cta-content h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.about-cta-content p {
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.about-cta-content .btn {
+    flex-shrink: 0;
+    font-weight: 600;
+}
+
+.programme-focus-list{
+    list-style: none;
+}
+
+h5{
+    color: #E1A642;
+}
+
+.programme-number{
+    color: #E1A642;
+}
+
+.tel{
+    color: #26332D;
+    text-decoration: none;
+}
+
+.icon{
+    color: #26332D;
+}
+
+
+
+
+
+

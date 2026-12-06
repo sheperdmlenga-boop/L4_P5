@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle for Integrated Community Development (CICOD)</title>
+    <link rel="stylesheet" href="css/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+   
+<header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark cicod-navbar">
+
+        <!-- Main navigation container -->
+        <div class="container-fluid px-3 px-lg-4">
+
+            <!-- CICOD Logo-->
+            <a class="navbar-brand d-flex align-items-center me-lg-4"
+               href="index.html">
+
+                <img src="images/Logo_CICOD.png"
+                     alt="CICOD Logo"
+                     class="img-fluid"
+                     style="height: 60px; width: auto;">
+            </a>
+
+            <!-- Mobile toggle button -->
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#cicodNavbar"
+                    aria-controls="cicodNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Collapsible navigation -->
+            <div class="collapse navbar-collapse" id="cicodNavbar">
+
+                <!-- Navigation links -->
+                <ul class="navbar-nav mx-lg-auto align-items-lg-stretch">
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="about.html">About Us</a>
+                    </li>
+
+                    <!-- Programmes dropdown -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle"
+                           href="programmes.html"
+                           id="navbarDropdown"
+                           role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+
+                            Programmes
+                        </a>
+
+                        <ul class="dropdown-menu"
+                            aria-labelledby="navbarDropdown">
+
+                            <li>
+                                <a class="dropdown-item" href="programmes.html#livelihood-security">
+                                    Livelihood Security
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="programmes.html#environment">
+                                    Environment & Climate Change
+                                </a>
+                            </li>
+
+                            <li><hr class="dropdown-divider"></li>
+
+                            <li>
+                                <a class="dropdown-item" href="programmes.html#education">
+                                    Education
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="programmes.html#water-sanitation">
+                                    Water & Sanitation
+                                </a>
+                            </li>
+
+                        </ul>
+                    </li>
+
+                   
+                    <li class="nav-item">
+                        <a class="nav-link active" href="news.html">
+                            News & Updates
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="get-involved.html">
+                            Get Involved
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact Us
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Social media icons -->
+                <div class="cicod-social-links d-flex align-items-center justify-content-center gap-2">
+
+                    <a href="https://web.facebook.com/people/Circle-for-Integrated-Community-Development-CICOD/100064565894720/"
+                       aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/cicod-malawi-725679403"
+                       aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+    <!--hero section-->
+     <section class="hero">
+
+        <img src="images/Screenshot 2026-11-27 111400.png"
+            alt="Agricultural and community development in Malawi"
+            class="hero-image">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <h1>News &amp; Updates</h1>
+
+            <h3>
+                Stories from Communities.
+            </h3>
+
+            <p>
+                Discover the latest activities, community initiatives and
+                development work supported by CICOD and its partners across Malawi.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- news content carousel -->
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2 class="section-heading">Latest News &amp; Updates</h2>
+                <p> Stay informed about CICOD's recent activities, community
+                    initiatives and development work. Explore stories that
+                    highlight the organisation's work with communities and
+                    development partners across Malawi.
+                </p>
+            </div>
+
+            <div class="programme-carousel" id="programmeCarousel">
+
+                <!-- Previous button -->
+                <button type="button"
+                        class="programme-control programme-prev"
+                        id="programmePrev"
+                        aria-label="Previous programme">
+
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+
+                <!-- Visible carousel area -->
+                <div class="programme-viewport" id="programmeViewport">
+
+                    <!-- Moving track -->
+                    <div class="programme-track" id="programmeTrack">
+
+
+                        <!-- CARD 1-->
+                        <div class="programme-card-item">
+
+                            <div class="card programme-card h-100">
+
+                                <img src="images/Environment.png"
+                                    class="card-img-top programme-card-img">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">
+                                         Climate &amp; Resilience
+                                    </h5>
+                                    <p class="news-date">
+                                        2026
+                                    </p>
+                                    <h3 class="news-card-title">
+                                        Strengthening Climate and Disaster Resilience
+                                    </h3>
+
+                                    <p class="card-text">
+                                        CICOD and its partners are working with communities
+                                        to strengthen climate resilience, disaster risk
+                                        management and participation in advocacy.
+                                    </p>
+
+                                     <a href="#climate-news"
+                                        class="btn btn-outline-success">
+                                        Read More
+                                    </a>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- CARD 2-->
+                        <div class="programme-card-item">
+
+                            <div class="card programme-card h-100">
+
+                                <img src="images/news-nutrition.png"
+                                    class="card-img-top programme-card-img">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">
+                                        Food &amp; Nutrition
+                                    </h5>
+                                    <p class="news-date">
+                                        2025
+                                    </p>
+                                    <h3 class="news-card-title">
+                                        Nutrition Awareness Activities Reach Communities
+                                    </h3>
+
+                                    <p class="card-text">
+                                        Nutrition awareness activities were conducted in
+                                        Mchinji and Lilongwe, promoting better nutrition,
+                                        dietary diversity and healthy community practices.
+                                    </p>
+
+                                     <a href="#nutrition-news"
+                                        class="btn btn-outline-success">
+                                        Read More
+                                    </a>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                       <!-- CARD 3-->
+                        <div class="programme-card-item">
+
+                            <div class="card programme-card h-100">
+
+                                <img src="images/news-literacy.png"
+                                    class="card-img-top programme-card-img">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">
+                                        Education
+                                    </h5>
+                                    <p class="news-date">
+                                        2025
+                                    </p>
+                                    <h3 class="news-card-title">
+                                        Adult Literacy Programme Supports Community Learning
+                                    </h3>
+
+                                    <p class="card-text">
+                                        An eight-month literacy programme in Mchinji
+                                        supported adults in developing basic literacy
+                                        skills and strengthening opportunities for learning.
+                                    </p>
+
+                                     <a href="#literacy-news"
+                                        class="btn btn-outline-success">
+                                        Read More
+                                    </a>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Next button -->
+                <button type="button"
+                        class="programme-control programme-next"
+                        id="programmeNext"
+                        aria-label="Next programme">
+
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!--More news in detail-->
+
+    <!-- Climate & Resilience Article -->
+     <section id="climate-news"
+            class="intro py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+
+                <!-- Description -->
+                <div class="col-lg-6">
+
+                    <span class="programme-number">
+                        Climate &amp; Resilience
+                    </span>
+
+                     <p class="news-date">
+                        2026
+                    </p>
+
+                    <h2 class="section-heading">Strengthening Climate and Disaster Resilience</h2>
+
+                    <p>
+                        CICOD is working with partners and communities to strengthen
+                        climate and disaster resilience in Malawi. The work focuses
+                        on helping communities understand climate risks and take
+                        part in activities that support disaster preparedness and
+                        risk reduction.
+                    </p>
+
+                    <p>
+                        Through community engagement, weather information and
+                        awareness activities, local groups are being supported to
+                        make better decisions about farming and preparedness for
+                        climate-related hazards.
+                    </p>
+
+                    <p>
+                        CICOD's involvement forms part of wider efforts to increase
+                        community participation in climate resilience and disaster
+                        risk management.
+                    </p>
+
+
+                </div>
+
+
+                <!-- Image -->
+                <div class="col-lg-6">
+
+                    <img src="images/Environment.png"
+                        alt="Environmental conservation and tree planting"
+                        class="img-fluid section-image">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    
+
+    <!-- Food & Nutrition Article -->
+    <section id="nutrition-news"
+            class="intro py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <!-- Image -->
+                <div class="col-lg-6">
+
+                    <img src="images/news-nutrition.png"
+                        class="img-fluid section-image">
+
+                </div>
+
+
+                <!-- Description -->
+                <div class="col-lg-6">
+
+                    <span class="programme-number">
+                        Food &amp; Nutrition
+                    </span>
+
+                     <p class="news-date">
+                        2025
+                    </p>
+
+                    <h2 class="section-heading">Nutrition Awareness Activities Reach Communities</h2>
+
+                    <p>
+                        In 2025, CICOD partnered with the Civil Society
+                        Organisation Nutrition Alliance (CSONA) and Concern
+                        Worldwide to support nutrition awareness activities in
+                        Mchinji and Lilongwe.
+                    </p>
+
+                    <p>
+                        The nutrition roadshows promoted messages around dietary
+                        diversity, sanitation and hygiene, gender equality,
+                        disability inclusion and participation within households
+                        and communities.
+                    </p>
+
+                    <p>
+                        The initiative aimed to help communities strengthen
+                        knowledge and practices that contribute to healthier,
+                        more inclusive and resilient households.
+                    </p>
+
+
+                </div>
+
+
+            
+            </div>
+
+        </div>
+
+    </section>
+    
+
+
+
+    <!-- Adult Literacy Article -->
+      <section id="literacy-news"
+            class="intro py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center g-4">
+
+                <!-- Description -->
+                <div class="col-lg-6">
+
+                    <span class="programme-number">
+                        Education
+                    </span>
+
+                     <p class="news-date">
+                        2025
+                    </p>
+
+                    <h2 class="section-heading">Adult Literacy Programme Supports Community Learning</h2>
+
+                    <p>
+                        CICOD supported an eight-month adult literacy programme in
+                        Mchinji District, helping 336 adults develop basic reading,
+                        writing and numeracy skills.
+                    </p>
+
+                    <p>
+                        Many of the participants were smallholder farmers. The
+                        programme was designed to strengthen their ability to read,
+                        write and use basic numeracy skills in their everyday
+                        activities, including farming and record keeping.
+                    </p>
+
+                    <p>
+                        The programme was implemented by CICOD in partnership with
+                        Concern Worldwide with funding from Irish Aid, highlighting
+                        the importance of adult education in supporting community
+                        development and economic participation.
+                    </p>
+
+
+                </div>
+
+                <!-- Image -->
+                <div class="col-lg-6">
+
+                    <img src="images/news-literacy.png"
+                        class="img-fluid section-image">
+
+                </div>
+
+
+            
+            </div>
+
+        </div>
+
+    </section>
+    
+</main>
+
+<!-- CICOD FOOTER -->
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- COLUMN 1: ORGANISATION INFORMATION -->
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <div class="footer-brand d-flex align-items-center mb-3">
+
+                    <img src="images/Logo_CICOD.png"
+                         alt="CICOD Logo"
+                         class="footer-logo me-2">
+
+                    <h4 class="mb-0">CICOD</h4>
+
+                </div>
+
+                <p>
+                    Circle for Integrated Community Development
+                    (CICOD) works to empower communities and
+                    promote sustainable development across Malawi.
+                </p>
+
+                <p class="footer-tagline">
+                    Empowering Communities, Building Sustainable Futures.
+                </p>
+
+            </div>
+
+
+            <!-- COLUMN 2: QUICK LINKS -->
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <h5 class="footer-heading">Quick Links</h5>
+
+                <ul class="footer-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About Us</a></li>
+
+                    <li><a href="projects.html">Projects</a></li>
+
+                    <li><a href="news.html">News & Updates</a></li>
+
+                    <li><a href="get-involved.html">Get Involved</a></li>
+
+                    <li><a href="contact.html">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 3: OUR PROGRAMMES -->
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <h5 class="footer-heading">Our Programmes</h5>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="programmes.html#livelihood-security">
+                            Livelihood Security
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="programmes.html#environment">
+                            Environment & Climate Change
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="programmes.html#education">
+                            Education
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="programmes.html#water-sanitation">
+                            Water & Sanitation
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 4: CONTACT INFORMATION -->
+            <div class="col-12 col-md-6 col-lg-3">
+
+                <h5 class="footer-heading">Contact Us</h5>
+
+                <ul class="footer-contact">
+
+                    <li>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Area 49, NewShire, Lilongwe, Malawi
+                    </li>
+
+                    <li>
+                        <i class="bi bi-telephone-fill"></i>
+                        <a href="tel:+265881615066">
+                            +265 881 61 50 66
+                        </a>
+                    </li>
+
+                    <li>
+                        <i class="bi bi-envelope-fill"></i>
+                        <a href="mailto:cicodmalawi2004@gmail.com">
+                            cicodmalawi2004@gmail.com
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Social Media -->
+                <div class="footer-social-links">
+
+                    <a href="https://web.facebook.com/people/Circle-for-Integrated-Community-Development-CICOD/100064565894720/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Facebook">
+
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/cicod-malawi-725679403"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p class="mb-0">
+                &copy; 2026 Circle for Integrated Community Development.
+                All Rights Reserved.
+            </p>
+
+            <p class="mb-0">
+                Together for a Better Malawi.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="CICOD.js"></script>
+    
+</body>
+</html>
